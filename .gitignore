@@ -1,0 +1,14 @@
+# Build artifacts
+src/*.o
+src/*.d
+pacman
+pacman.exe
+
+# Bundled toolchain & libs (re-downloaded by setup.ps1)
+tools/
+
+# Editor / OS junk
+.vscode/.ropeproject/
+*.swp
+.DS_Store
+Thumbs.db
